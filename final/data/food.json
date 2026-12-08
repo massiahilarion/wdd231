@@ -1,0 +1,37 @@
+[
+  {
+    "id": "afang-soup",
+    "name": "Afang Soup",
+    "ingredients": "Afang leaves, waterleaf, palm oil, crayfish, fish or meat",
+    "servedWith": "Fufu, garri, or pounded yam",
+    "description": "A rich, leafy soup that is one of the best-known dishes of the Ibibio and Efik peoples."
+  },
+  {
+    "id": "edikang-ikong",
+    "name": "Edikang Ikong",
+    "ingredients": "Fluted pumpkin leaves, waterleaf, palm oil, fish, meat",
+    "servedWith": "Fufu, garri, or pounded yam",
+    "description": "A thick vegetable soup packed with leaves, often served at celebrations."
+  },
+  {
+    "id": "ekpang-nkukwo",
+    "name": "Ekpang Nkukwo",
+    "ingredients": "Grated cocoyam, cocoyam leaves, palm oil, crayfish, fish",
+    "servedWith": "Eaten as a one-pot meal",
+    "description": "A hearty dish of grated cocoyam wrapped in leaves and slow-cooked in a spicy palm oil sauce."
+  },
+  {
+    "id": "atama-soup",
+    "name": "Atama Soup",
+    "ingredients": "Atama leaves, palm oil, crayfish, fish or meat",
+    "servedWith": "Fufu or other soft swallow foods",
+    "description": "A fragrant green soup made with atama leaves that is popular in Ibibio homes."
+  },
+  {
+    "id": "fisherman-soup",
+    "name": "Fisherman Soup",
+    "ingredients": "Fresh fish, shellfish, peppers, palm oil",
+    "servedWith": "Boiled yam, plantain, or fufu",
+    "description": "A peppery seafood soup that suits a coastal state with a long Atlantic shoreline."
+  }
+]

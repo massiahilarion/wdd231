@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attractions, Food and Culture | Discover Akwa Ibom</title>
+  <meta name="description" content="Browse 15 places to visit in Akwa Ibom State, filter by category, save your favourites, and learn about local dishes and culture.">
+  <meta name="author" content="Sunday Isaac Udoh">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Discover Akwa Ibom">
+  <meta property="og:title" content="Attractions, Food and Culture | Discover Akwa Ibom">
+  <meta property="og:description" content="Browse 15 places to visit in Akwa Ibom State, plus local dishes and cultural highlights.">
+  <meta property="og:image" content="https://massiahilarion.github.io/wdd231/final/images/og-image.png">
+  <meta property="og:image:alt" content="Illustration of a palm-lined beach at sunset with the words Discover Akwa Ibom">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/logo.webp" type="image/svg+xml">
+  <link rel="icon" href="images/logo.webp" sizes="32x32" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="scripts/attractions.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.webp" alt="" width="36" height="36">
+        <span>Discover Akwa Ibom</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span aria-hidden="true">&#9776;</span></button>
+      <nav aria-label="Main">
+        <ul id="primary-nav" class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html" aria-current="page">Attractions</a></li>
+          <li><a href="plan-your-visit.html">Plan Your Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1 class="page-title">Attractions, Food and Culture</h1>
+    <p>Find places to visit across Akwa Ibom State. Filter the list, save the places you like, and open any card for more detail.</p>
+
+    <noscript><p class="message">This page uses JavaScript to show the attractions list. Please turn it on to see it.</p></noscript>
+
+    <section class="panel" aria-labelledby="places-title">
+      <h2 id="places-title">Places to visit</h2>
+
+      <form id="filters" class="controls" role="search" aria-label="Filter attractions">
+        <div class="field">
+          <label for="search">Search</label>
+          <input id="search" type="search" placeholder="Name, town, or interest" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category"><option value="all">Loading&hellip;</option></select>
+        </div>
+        <div class="field">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="name">Name (A to Z)</option>
+            <option value="town">Town (A to Z)</option>
+          </select>
+        </div>
+        <div class="check">
+          <input id="saved-only" type="checkbox">
+          <label for="saved-only">Show only my saved places</label>
+        </div>
+      </form>
+
+      <p id="results-count" class="note" aria-live="polite" tabindex="-1">Loading attractions&hellip;</p>
+      <ul id="attractions-grid" class="grid">
+        <li class="message">Loading attractions&hellip;</li>
+      </ul>
+    </section>
+
+    <section id="food-culture" class="panel" aria-labelledby="food-title">
+      <h2 id="food-title">Food and culture</h2>
+      <h3>Dishes to try</h3>
+      <ul id="food-grid" class="grid">
+        <li class="message">Loading dishes&hellip;</li>
+      </ul>
+      <h3>Culture highlights</h3>
+      <ul>
+        <li><strong>Peoples and languages:</strong> Ibibio, Annang, and Oron are among the peoples and languages of the state.</li>
+        <li><strong>Raffia craft:</strong> Ikot Ekpene is known as Raffia City for handmade items such as bags, mats, and hats.</li>
+        <li><strong>Music, dance, and masquerades:</strong> These are showcased at cultural events such as the Annang Festival of Arts and Culture. See <a href="plan-your-visit.html#events">festivals and events</a>.</li>
+        <li><strong>Seafood:</strong> The state has a long Atlantic coastline, so fish, shrimp, crayfish, and oysters are part of local cooking.</li>
+      </ul>
+    </section>
+  </main>
+
+  <dialog id="detail-dialog" aria-labelledby="detail-title">
+    <div id="detail-content" class="modal-body"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <ul class="footer-links">
+      <li><a href="plan-your-visit.html#attributions">Attributions</a></li>
+      <li><a href="https://www.awesomescreenshot.com/video/59014457?key=a8af7785614d38bf5f3c8de9939268d3" target="_blank" rel="noopener">JavaScript demo video<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+    </ul>
+    <p>&copy; 2026 Sunday Isaac Udoh &ndash; WDD 231, Brigham Young University</p>
+  </footer>
+</body>
+</html>

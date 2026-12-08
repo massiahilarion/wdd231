@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan Your Visit | Discover Akwa Ibom</title>
+  <meta name="description" content="Festivals and events, practical travel tips, and an inquiry form to help you plan a trip to Akwa Ibom State, Nigeria.">
+  <meta name="author" content="Sunday Isaac Udoh">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Discover Akwa Ibom">
+  <meta property="og:title" content="Plan Your Visit | Discover Akwa Ibom">
+  <meta property="og:description" content="Festivals, travel tips, and an inquiry form for planning a trip to Akwa Ibom State.">
+  <meta property="og:image" content="https://massiahilarion.github.io/wdd231/final/images/og-image.png">
+  <meta property="og:image:alt" content="Illustration of a palm-lined beach at sunset with the words Discover Akwa Ibom">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/logo.webp" type="image/svg+xml">
+  <link rel="icon" href="images/logo.webp" sizes="32x32" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="scripts/plan.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.webp" alt="" width="36" height="36">
+        <span>Discover Akwa Ibom</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span aria-hidden="true">&#9776;</span></button>
+      <nav aria-label="Main">
+        <ul id="primary-nav" class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html">Attractions</a></li>
+          <li><a href="plan-your-visit.html" aria-current="page">Plan Your Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1 class="page-title">Plan Your Visit</h1>
+    <p>Find out what is happening, get practical tips, and ask us a question.</p>
+
+    <section id="events" class="panel" aria-labelledby="events-title">
+      <h2 id="events-title">Festivals and events</h2>
+      <p>Dates change from year to year. Confirm details with official Akwa Ibom State announcements before you travel.</p>
+      <ul id="events-grid" class="grid">
+        <li class="message">Loading events&hellip;</li>
+      </ul>
+    </section>
+
+    <section id="travel-tips" class="panel" aria-labelledby="tips-title">
+      <h2 id="tips-title">Travel tips</h2>
+      <details>
+        <summary>Best time to visit</summary>
+        <p>The state government website says the dry season runs from November to March and the wet season from April to October, with average temperatures of about 23 to 31 degrees Celsius. December is in the dry season and is busy with festivals, so book early.</p>
+      </details>
+      <details>
+        <summary>Getting there</summary>
+        <p>Uyo is the state capital and is served by Victor Attah International Airport. You can also reach the state by road from neighbouring states. Check current flight and road conditions before you travel.</p>
+      </details>
+      <details>
+        <summary>Getting around</summary>
+        <p>Attractions are spread across the state. Ibeno and Oron are on the coast, while Ikot Ekpene is inland. Ask your hotel to help you arrange a trusted driver for longer trips.</p>
+      </details>
+      <details>
+        <summary>Money and payments</summary>
+        <p>Carry some Nigerian naira in cash for markets, transport, and small purchases, and ask in advance whether a place accepts cards.</p>
+      </details>
+      <details>
+        <summary>Health and safety</summary>
+        <p>Ask a doctor or travel clinic about routine vaccines and malaria prevention before you go. Check official travel advisories and local news for current safety information, and keep copies of your important documents.</p>
+      </details>
+      <details>
+        <summary>Respect local customs</summary>
+        <p>Dress modestly at religious and traditional events, greet people politely, and ask before photographing people. Visit solemn places such as the Bridge of No Return with respect.</p>
+      </details>
+    </section>
+
+    <section id="inquiry" class="panel" aria-labelledby="inquiry-title">
+      <h2 id="inquiry-title">Inquiry form</h2>
+      <p>Tell us about your trip and what you would like to know. Fields marked with an asterisk (*) are required.</p>
+
+      <form id="inquiry-form" action="thanks.html" method="get">
+        <fieldset>
+          <legend>Your details</legend>
+          <div class="field">
+            <label for="name">Full name *</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address *</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number (optional)</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>About your visit</legend>
+          <div class="field">
+            <label for="topic">What do you need help with? *</label>
+            <select id="topic" name="topic" required>
+              <option value="">Choose a topic</option>
+              <option value="Places to visit">Places to visit</option>
+              <option value="Food and culture">Food and culture</option>
+              <option value="Festivals and events">Festivals and events</option>
+              <option value="Travel planning">Travel planning</option>
+              <option value="Something else">Something else</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>I am a *</legend>
+            <div class="check">
+              <input id="visitor-diaspora" name="visitor" type="radio" value="Nigerian living abroad" required>
+              <label for="visitor-diaspora">Nigerian living abroad</label>
+            </div>
+            <div class="check">
+              <input id="visitor-first" name="visitor" type="radio" value="First-time visitor">
+              <label for="visitor-first">First-time visitor</label>
+            </div>
+            <div class="check">
+              <input id="visitor-local" name="visitor" type="radio" value="Local resident">
+              <label for="visitor-local">Local resident</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="month">When are you planning to visit? (optional)</label>
+            <input id="month" name="month" type="month">
+          </div>
+          <div class="field">
+            <label for="travellers">Number of travellers</label>
+            <input id="travellers" name="travellers" type="number" min="1" max="50" value="1">
+          </div>
+
+          <fieldset>
+            <legend>I am interested in (optional)</legend>
+            <div class="check">
+              <input id="interest-nature" name="interests" type="checkbox" value="Beaches and nature">
+              <label for="interest-nature">Beaches and nature</label>
+            </div>
+            <div class="check">
+              <input id="interest-history" name="interests" type="checkbox" value="History and heritage">
+              <label for="interest-history">History and heritage</label>
+            </div>
+            <div class="check">
+              <input id="interest-food" name="interests" type="checkbox" value="Food">
+              <label for="interest-food">Food</label>
+            </div>
+            <div class="check">
+              <input id="interest-festivals" name="interests" type="checkbox" value="Festivals and events">
+              <label for="interest-festivals">Festivals and events</label>
+            </div>
+          </fieldset>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your question</legend>
+          <div class="field">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" minlength="10" maxlength="500" required aria-describedby="message-count"></textarea>
+            <p id="message-count" class="note"></p>
+          </div>
+        </fieldset>
+
+        <button class="btn" type="submit">Send inquiry</button>
+      </form>
+    </section>
+
+    <section id="attributions" class="panel" aria-labelledby="attributions-title">
+      <h2 id="attributions-title">Attributions</h2>
+      <ul>
+        <li>Weather data: <a href="https://open-meteo.com/">Open-Meteo.com</a>, licensed under CC BY 4.0.</li>
+        <li>Fonts: Playfair Display and Open Sans from <a href="https://fonts.google.com/">Google Fonts</a>, licensed under the SIL Open Font License.</li>
+        <li>Illustrations and icons: created for this project.</li>
+        <li>Information about places: compiled from <a href="https://en.wikipedia.org/wiki/Ibeno_Beach">Wikipedia (Ibeno Beach)</a>, <a href="https://www.withinnigeria.com/piece/2023/01/17/interesting-places-to-visit-in-akwa-ibom/">Within Nigeria</a>, <a href="https://akwaibomstate.gov.ng/about-akwa-ibom/">the Akwa Ibom State Government website</a>, and <a href="https://rexclarkeadventures.com/?p=7495">Rex Clarke Adventures</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <ul class="footer-links">
+      <li><a href="plan-your-visit.html#attributions">Attributions</a></li>
+      <li><a href="https://www.awesomescreenshot.com/video/59014457?key=a8af7785614d38bf5f3c8de9939268d3" target="_blank" rel="noopener">JavaScript demo video<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+    </ul>
+    <p>&copy; 2026 Sunday Isaac Udoh &ndash; WDD 231, Brigham Young University</p>
+  </footer>
+</body>
+</html>

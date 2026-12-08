@@ -1,0 +1,167 @@
+[
+  {
+    "id": "ibeno-beach",
+    "name": "Ibeno Beach",
+    "town": "Ibeno",
+    "category": "beach-nature",
+    "bestFor": "Families and beach lovers",
+    "summary": "A long Atlantic beach often described as one of the longest sand beaches in West Africa.",
+    "details": "Ibeno Beach lies on the Atlantic coast beside the Qua Iboe River estuary. Visitors come for long walks on the sand, beach football, water sports, and boat rides.",
+    "fact": "A popular beach party is held here every year on 26 December.",
+    "featured": true
+  },
+  {
+    "id": "qua-iboe-estuary",
+    "name": "Qua Iboe River Estuary",
+    "town": "Ibeno",
+    "category": "beach-nature",
+    "bestFor": "Nature lovers and photographers",
+    "summary": "The estuary where the Qua Iboe River meets the Atlantic Ocean.",
+    "details": "The Qua Iboe River estuary is the main estuary of the Ibeno area and sits next to Ibeno Beach. It is a good place for scenic views of the river and the coast.",
+    "fact": "Ibeno is the local government area that is home to both the estuary and Ibeno Beach.",
+    "featured": false
+  },
+  {
+    "id": "ibom-tropicana",
+    "name": "Ibom Tropicana Entertainment Centre",
+    "town": "Uyo",
+    "category": "parks-leisure",
+    "bestFor": "Families and groups of friends",
+    "summary": "A large entertainment complex with shopping, a cinema, and parks.",
+    "details": "Ibom Tropicana is a resort-style complex with a five-star hotel, shopping malls, a cinema, a convention centre, and dry and wet parks.",
+    "fact": "Hotel, shopping, and parks are all in one compound.",
+    "featured": true
+  },
+  {
+    "id": "ibom-plaza",
+    "name": "Ibom Plaza",
+    "town": "Uyo",
+    "category": "parks-leisure",
+    "bestFor": "Evening outings and sports fans",
+    "summary": "A public recreation space in Uyo with a big screen for sports broadcasts.",
+    "details": "Ibom Plaza was established in 2001 as a tourism and recreation space. It has a raised screen that is used to show sports broadcasts to crowds.",
+    "fact": "Established in 2001.",
+    "featured": false
+  },
+  {
+    "id": "ibom-unity-park",
+    "name": "Ibom Unity Park",
+    "town": "Uyo",
+    "category": "parks-leisure",
+    "bestFor": "Families and history lovers",
+    "summary": "The state's largest recreational park, which is also a memorial to fallen soldiers.",
+    "details": "Ibom Unity Park is a large green space for relaxing and recreation. It hosts the Armed Forces Remembrance Day ceremony each year.",
+    "fact": "It is described as the largest recreational park in Akwa Ibom State.",
+    "featured": false
+  },
+  {
+    "id": "discovery-park",
+    "name": "Discovery Park",
+    "town": "Uyo",
+    "category": "parks-leisure",
+    "bestFor": "Relaxing with family or friends",
+    "summary": "An open-air park with gardens, barbecue stands, and event centres.",
+    "details": "Discovery Park is on Udo Udoma Avenue in Uyo. It is a pleasant place to sit, eat, and meet friends. Opening hours can change, so check before you go.",
+    "fact": "It is located on Udo Udoma Avenue.",
+    "featured": false
+  },
+  {
+    "id": "akwa-ibom-christmas-village",
+    "name": "Akwa Ibom Christmas Village",
+    "town": "Uyo",
+    "category": "parks-leisure",
+    "bestFor": "Families visiting in December",
+    "summary": "A festive December attraction with markets, performances, and food stalls.",
+    "details": "Reports say the Christmas Village began in December 2020 at Unity Park in Uyo. It is a seasonal attraction, so confirm that it is running before you plan a trip around it.",
+    "fact": "It is a seasonal attraction held around Christmas.",
+    "featured": false
+  },
+  {
+    "id": "godswill-akpabio-stadium",
+    "name": "Godswill Akpabio International Stadium",
+    "town": "Uyo",
+    "category": "modern",
+    "bestFor": "Sports fans",
+    "summary": "A modern all-seater stadium that has hosted major football matches.",
+    "details": "The stadium was completed in 2014 and is the home ground of Akwa United. It has also hosted international football matches. Reports describe a main bowl of about 30,000 seats.",
+    "fact": "Completed in 2014.",
+    "featured": false
+  },
+  {
+    "id": "ibom-e-library",
+    "name": "Ibom E-Library",
+    "town": "Uyo",
+    "category": "modern",
+    "bestFor": "Students and curious visitors",
+    "summary": "A digital library described as the first and largest of its kind in West Africa.",
+    "details": "The Ibom E-Library offers e-learning and video-conferencing facilities. It shows how the state capital is investing in technology and education.",
+    "fact": "Described as the first and largest e-library in West Africa.",
+    "featured": false
+  },
+  {
+    "id": "ibom-icon-resort",
+    "name": "Ibom Icon Hotel and Golf Resort",
+    "town": "Uyo",
+    "category": "modern",
+    "bestFor": "Golfers and travellers who want a resort stay",
+    "summary": "A hotel and golf resort in Uyo, formerly known as Le Meridien Ibom.",
+    "details": "The resort offers hotel rooms, dining, and a golf course. Many travel guides still list it under its older name, Le Meridien Ibom Hotel and Golf Resort.",
+    "fact": "Many guides still call it Le Meridien Ibom.",
+    "featured": false
+  },
+  {
+    "id": "oron-museum",
+    "name": "Oron Museum",
+    "town": "Oron",
+    "category": "culture",
+    "bestFor": "History and art lovers",
+    "summary": "A museum of wooden sculptures and ethnographic artifacts.",
+    "details": "Oron Museum was established in 1958. It was damaged during the Nigerian civil war and reopened in 1975. Its collection includes carved wooden sculptures and cultural objects.",
+    "fact": "Established in 1958 and reopened in 1975.",
+    "featured": true
+  },
+  {
+    "id": "raffia-city-plaza",
+    "name": "Raffia City Plaza",
+    "town": "Ikot Ekpene",
+    "category": "culture",
+    "bestFor": "Craft lovers and families",
+    "summary": "A free public park in Ikot Ekpene with displays of raffia craft.",
+    "details": "The plaza has trees, sitting areas, a playground, and displays of Anang cultural artifacts made from raffia. Ikot Ekpene, known as Raffia City, is famous for handmade raffia items such as bags, mats, and hats.",
+    "fact": "Entry to the park is described as free.",
+    "featured": false
+  },
+  {
+    "id": "amalgamation-house",
+    "name": "Amalgamation House",
+    "town": "Ikot Abasi",
+    "category": "history",
+    "bestFor": "History lovers and students",
+    "summary": "A historic building linked to Lord Lugard and the amalgamation of Nigeria.",
+    "details": "Local tourism accounts link Amalgamation House to Lord Lugard and the 1914 amalgamation of the Northern and Southern Protectorates. Confirm opening arrangements before you travel.",
+    "fact": "It stands close to Lord Lugard's Residence.",
+    "featured": false
+  },
+  {
+    "id": "lugard-residence",
+    "name": "Lord Lugard's Residence",
+    "town": "Ikot Abasi",
+    "category": "history",
+    "bestFor": "History lovers",
+    "summary": "A historic residence in Ikot Abasi, opposite Amalgamation House.",
+    "details": "Lord Lugard's Residence is in Ikot Abasi, close to Amalgamation House. Visiting both sites together makes a short heritage trip.",
+    "fact": "Both heritage sites are in Ikot Abasi.",
+    "featured": false
+  },
+  {
+    "id": "bridge-of-no-return",
+    "name": "Bridge of No Return",
+    "town": "Ikot Abasi",
+    "category": "history",
+    "bestFor": "Visitors interested in the history of the slave trade",
+    "summary": "A solemn historic site connected to the transatlantic slave trade.",
+    "details": "The Akwa Ibom State Government website says the Bridge of No Return was built in Ikot Abasi in 1795. Tourism accounts describe it as a last holding point for enslaved people before they were shipped away. Please visit respectfully.",
+    "fact": "Built in 1795, according to the state government website.",
+    "featured": false
+  }
+]

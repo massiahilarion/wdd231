@@ -1,0 +1,30 @@
+[
+  {
+    "id": "christmas-carols-festival",
+    "name": "Akwa Ibom Christmas Carols Festival",
+    "period": "December",
+    "place": "Announced each year",
+    "description": "An annual festival of Christmas carols that brings people together for the holiday season."
+  },
+  {
+    "id": "ibeno-beach-party",
+    "name": "Ibeno Beach Party",
+    "period": "26 December",
+    "place": "Ibeno Beach, Ibeno",
+    "description": "An annual beach party that draws thousands of visitors to the coast the day after Christmas."
+  },
+  {
+    "id": "food-festival",
+    "name": "Akwa Ibom Food Festival",
+    "period": "Dates vary",
+    "place": "Announced each year",
+    "description": "A food festival that news reports said would showcase 156 cuisines in 2025."
+  },
+  {
+    "id": "annang-festival",
+    "name": "Annang Festival of Arts and Culture",
+    "period": "Dates vary",
+    "place": "Announced each year",
+    "description": "A festival of traditional music, dance, masquerades, and art exhibitions."
+  }
+]

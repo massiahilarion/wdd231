@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discover Akwa Ibom | Tourism Guide to Akwa Ibom State, Nigeria</title>
+  <meta name="description" content="Plan your trip to Akwa Ibom State, Nigeria. Check the live weather in Uyo and find beaches, history, local food, and festivals.">
+  <meta name="author" content="Sunday Isaac Udoh">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Discover Akwa Ibom">
+  <meta property="og:title" content="Discover Akwa Ibom | Tourism Guide to Akwa Ibom State, Nigeria">
+  <meta property="og:description" content="Beaches, history, food, and festivals. Your guide to Akwa Ibom State, Nigeria.">
+  <meta property="og:image" content="https://massiahilarion.github.io/wdd231/final/images/og-image.png">
+  <meta property="og:image:alt" content="Illustration of a palm-lined beach at sunset with the words Discover Akwa Ibom">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/logo.webp" type="image/svg+xml">
+  <link rel="icon" href="images/logo.webp" sizes="32x32" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="scripts/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.webp" alt="" width="36" height="36">
+        <span>Discover Akwa Ibom</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span aria-hidden="true">&#9776;</span></button>
+      <nav aria-label="Main">
+        <ul id="primary-nav" class="nav-menu">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="attractions.html">Attractions</a></li>
+          <li><a href="plan-your-visit.html">Plan Your Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img src="images/Tropical Sunset Beach Retreat.webp" alt="Illustration of a palm-lined Atlantic beach at sunset" width="50" height="500" fetchpriority="high">
+      <div class="hero-text">
+        <h1 id="hero-title">Discover Akwa Ibom</h1>
+        <p>Beaches, history, food, and festivals. Your guide to Akwa Ibom State, Nigeria.</p>
+        <p id="welcome" aria-live="polite"></p>
+        <a class="btn btn-alt" href="attractions.html">Explore attractions</a>
+      </div>
+    </section>
+
+    <div class="container">
+      <noscript><p class="message">This site uses JavaScript for the weather, attractions list, and menu. Please turn it on to see everything.</p></noscript>
+
+      <section class="panel" aria-labelledby="weather-title">
+        <h2 id="weather-title" class="weather-title">Current weather in Uyo</h2>
+        <div class="unit-toggle" role="group" aria-label="Temperature unit">
+          <button class="btn btn-alt" type="button" data-unit="C" aria-pressed="true">&deg;C</button>
+          <button class="btn btn-alt" type="button" data-unit="F" aria-pressed="false">&deg;F</button>
+        </div>
+        <div id="weather" aria-live="polite"><p>Loading the weather&hellip;</p></div>
+        <p class="note">Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a>.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="featured-title">
+        <h2 id="featured-title" class="center">Featured attractions</h2>
+        <ul id="featured" class="grid">
+          <li class="message">Loading attractions&hellip;</li>
+        </ul>
+        <p class="center"><a class="btn" href="attractions.html">See all attractions</a></p>
+      </section>
+
+      <section class="panel" aria-labelledby="audience-title">
+        <h2 id="audience-title" class="center">Who is this guide for?</h2>
+        <ul class="grid">
+          <li class="card">
+            <div class="card-body">
+              <h3>Visiting from abroad</h3>
+              <p>Planning a trip home in December? Check the weather, pick your places, and see which festivals fall during your stay.</p>
+              <a href="plan-your-visit.html#events">See festivals and events</a>
+            </div>
+          </li>
+          <li class="card">
+            <div class="card-body">
+              <h3>First-time tourists</h3>
+              <p>Find local dishes to try, cultural experiences worth your time, and practical travel tips.</p>
+              <a href="attractions.html#food-culture">Explore food and culture</a>
+            </div>
+          </li>
+          <li class="card">
+            <div class="card-body">
+              <h3>Local residents</h3>
+              <p>Look for something new to do with family and friends, and save the places you want to visit.</p>
+              <a href="attractions.html">Browse and save places</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <ul class="footer-links">
+      <li><a href="plan-your-visit.html#attributions">Attributions</a></li>
+      <li><a href="https://www.awesomescreenshot.com/video/59014457?key=a8af7785614d38bf5f3c8de9939268d3" target="_blank" rel="noopener">JavaScript demo video<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+    </ul>
+    <p>&copy; 2026 Sunday Isaac Udoh &ndash; WDD 231, Brigham Young University</p>
+  </footer>
+</body>
+</html>
