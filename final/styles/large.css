@@ -1,0 +1,55 @@
+/* ---------- Tablet: two-column grids ---------- */
+@media (min-width: 600px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .forecast { font-size: 0.95rem; }
+}
+
+/* ---------- Larger screens ---------- */
+@media (min-width: 700px) {
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 1.75rem; }
+
+  /* Hero: wide banner with the text below, aligned left */
+  .hero img { max-height: 320px; object-fit: cover; }
+  .hero-text { padding: 1.5rem 1rem 2rem; text-align: left; }
+
+  /* Weather: current conditions on the left, forecast on the right */
+  .weather-title { text-align: left; }
+  .unit-toggle { justify-content: flex-start; }
+  #weather { display: grid; grid-template-columns: 1fr 1.6fr; gap: 0 2rem; align-items: center; }
+  #weather > p, .weather-now { text-align: left; justify-content: flex-start; }
+  .forecast { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+  #weather > .note { grid-column: 1 / -1; }
+
+  /* Footer: copyright on the left, links on the right */
+  .site-footer {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: max(2rem, calc((100% - 1100px) / 2 + 1rem));
+    text-align: left;
+  }
+  .footer-links { margin: 0; gap: 0.25rem 1.5rem; }
+
+  .container { padding: 2rem 1rem; }
+  .panel { padding: 1.5rem 2rem; }
+  .brand { font-size: 1.5rem; }
+
+  /* Navigation: links in a row on the right, no hamburger */
+  .js .nav-toggle { display: none; }
+  .site-header nav { flex-basis: auto; margin-left: auto; }
+  .nav-menu,
+  .js .nav-menu {
+    display: flex;
+    gap: 0.25rem;
+  }
+  .nav-menu a { border-left: 0; border-bottom: 4px solid transparent; }
+  .nav-menu a:hover { border-left-color: transparent; border-bottom-color: var(--gold); }
+  .nav-menu a[aria-current="page"] { border-left-color: transparent; border-bottom-color: var(--gold); }
+}
+
+/* ---------- Desktop: three-column grids ---------- */
+@media (min-width: 900px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
